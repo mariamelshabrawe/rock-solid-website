@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Phone, Mail, MapPin, Clock, Send, Building2, MessageSquare } from 'lucide-react';
+import { Phone, Mail, MapPin, Clock, Send, Building2, MessageSquare, Box } from 'lucide-react';
 import { ImageWithFallback } from '../components/figma/ImageWithFallback';
 import { useLanguage } from '../contexts/LanguageContext';
 
@@ -46,7 +46,7 @@ export function ContactPage() {
     {
       icon: Mail,
       title: t('contact.form.email'),
-      details: ['info@rocksolid.qa', 'projects@rocksolid.qa'],
+      details: ['barazan1000@hotmail.com', ''],
       description: '',
     },
     {
@@ -56,9 +56,9 @@ export function ContactPage() {
       description: '',
     },
     {
-      icon: Clock,
+      icon: Box,
       title: t('contact.hours.title'),
-      details: ['Monday - Friday: 8:00 AM - 6:00 PM', 'Saturday: 9:00 AM - 2:00 PM', 'Sunday: Closed'],
+      details: [t('contact.hours.weekday'), ''],
       description: '',
     },
   ];
@@ -67,14 +67,14 @@ export function ContactPage() {
     {
       icon: Building2,
       title: 'Project Inquiries',
-      email: 'projects@rocksolid.qa',
-      phone: '+974 1234 5678',
+      email: 'barazan1000@hotmail.com',
+      phone: '+974 30660400',
     },
     {
       icon: MessageSquare,
       title: 'General Questions',
-      email: 'info@rocksolid.qa',
-      phone: '+974 8765 4321',
+      email: 'barazan1000@hotmail.com',
+      phone: '+974 30660400',
     },
   ];
 
@@ -84,7 +84,7 @@ export function ContactPage() {
       <section className="relative h-[60vh] flex items-center">
         <div className="absolute inset-0">
           <ImageWithFallback
-            src="https://images.unsplash.com/photo-1762146828422-50a8bd416d3c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxhcmNoaXRlY3R1cmUlMjBibHVlcHJpbnRzJTIwZW5naW5lZXJ8ZW58MXx8fHwxNzcxOTcyODk0fDA&ixlib=rb-4.1.0&q=80&w=1080"
+            src="/decor.png"
             alt="Contact us"
             className="w-full h-full object-cover"
           />
@@ -116,7 +116,7 @@ export function ContactPage() {
               </div>
               <h2 className="text-4xl font-bold text-accent mb-6"> {t('contact.form.title')}</h2>
               <p className="text-lg text-muted-foreground mb-8">
-                Fill out the form below and our team will get back to you within 24 hours.
+                {t('contact.info.form')}
               </p>
 
               <form onSubmit={handleSubmit} className="space-y-6">
@@ -185,7 +185,7 @@ export function ContactPage() {
                   </div>
                 </div>
 
-                <div>
+                {/*<div>
                   <label htmlFor="service" className="block text-sm uppercase tracking-wider text-accent mb-2">
                     {t('contact.form.subject')} 
                   </label>
@@ -206,7 +206,7 @@ export function ContactPage() {
                     <option value="maintenance">Maintenance Services</option>
                     <option value="other">Other</option>
                   </select>
-                </div>
+  </div> */}
 
                 <div>
                   <label htmlFor="message" className="block text-sm uppercase tracking-wider text-accent mb-2">
@@ -256,24 +256,10 @@ export function ContactPage() {
                 </div>
               </div>
 
-              {/* Quick Contact */}
-              <div className="space-y-4">
-                <h3 className="text-2xl font-bold text-accent mb-6">Quick Contact</h3>
-                {departments.map((dept, index) => (
-                  <div key={index} className="bg-white border-l-4 border-primary p-6">
-                    <div className="flex items-center gap-3 mb-3">
-                      <dept.icon className="w-5 h-5 text-primary" />
-                      <h4 className="font-bold text-accent">{dept.title}</h4>
-                    </div>
-                    <p className="text-muted-foreground mb-1">
-                      <span className="text-accent">Email:</span> {dept.email}
-                    </p>
-                    <p className="text-muted-foreground">
-                      <span className="text-accent">Phone:</span> {dept.phone}
-                    </p>
-                  </div>
-                ))}
-              </div>
+       
+
+
+
             </div>
           </div>
         </div>
@@ -304,33 +290,7 @@ export function ContactPage() {
         </div>
       </section>
 
-      {/* Call to Action */}
-      <section className="py-20 bg-primary">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">
-          {t('contact.info.ready')}
-          </h2>
-          <p className="text-xl text-white/90 mb-8 max-w-2xl mx-auto">
-            {t('contact.info.team')}
-          </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <a
-              href="tel:+97412345678"
-              className="inline-flex items-center gap-2 px-8 py-4 bg-white hover:bg-gray-100 text-accent uppercase tracking-wider transition-colors"
-            >
-              <Phone className="w-5 h-5" />
-              Call Now
-            </a>
-            <a
-              href="mailto:info@rocksolid.qa"
-              className="inline-flex items-center gap-2 px-8 py-4 border-2 border-white hover:bg-white hover:text-accent text-white uppercase tracking-wider transition-colors"
-            >
-              <Mail className="w-5 h-5" />
-              Email Us
-            </a>
-          </div>
-        </div>
-      </section>
+    
     </div>
   );
 }

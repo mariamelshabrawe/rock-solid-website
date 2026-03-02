@@ -1,5 +1,5 @@
 import { Link } from 'react-router';
-import { ArrowRight, Building2, Hammer, Package, TrendingUp, Users, Award } from 'lucide-react';
+import { ArrowRight, Building2, Hammer, Package, TrendingUp, Users, Award, BrickWall,Zap, Shovel, Wrench, PaintRoller  } from 'lucide-react';
 import { ImageWithFallback } from '../components/figma/ImageWithFallback';
 import { useLanguage } from '../contexts/LanguageContext';
 
@@ -8,37 +8,52 @@ export function HomePage() {
 
   const services = [
     {
-      icon: Building2,
+      icon: Shovel,
       title: t('services.construction'),
-      description: t('services.construction.desc'),
+      description: t(''),
     },
     {
-      icon: Hammer,
+      icon: BrickWall,
       title: t('services.projectManagement'),
-      description: t('services.projectManagement.desc'),
+      description: t(''),
     },
     {
-      icon: Package,
+      icon: Zap,
       title: t('services.materials'),
-      description: t('services.materials.desc'),
+      description: t(''),
+    },
+    {
+      icon: Building2,
+      title: t('services.tiling'),
+      description: t(''),
+    },
+    {
+      icon: PaintRoller,
+      title: t( 'services.gypsum'),
+      description: t(''),
+    },
+    {
+      icon: Wrench,
+      title: t('services.plumping'),
+      description: t(''),
     },
   ];
 
   const projects = [
     {
       title: t('projects.commercial'),
-      category: t('projects.commercial.cat'),
-      image: 'https://images.unsplash.com/photo-1553601581-8a1f1010efbe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBvZmZpY2UlMjBidWlsZGluZyUyMGZhY2FkZXxlbnwxfHx8fDE3NzE5NzI4OTJ8MA&ixlib=rb-4.1.0&q=80&w=1080',
+      category: t(''),
+      image: '/bani-hagar.png',
     },
     {
       title: t('projects.villa'),
-      category: t('projects.villa.cat'),
-      image: 'https://images.unsplash.com/photo-1760129745103-91c4022ed5fb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxsdXh1cnklMjB2aWxsYSUyMHJlc2lkZW50aWFsJTIwY29uc3RydWN0aW9ufGVufDF8fHx8MTc3MTk3Mjg5M3ww&ixlib=rb-4.1.0&q=80&w=1080',
+      category: t(''),
+      image: '/rodet-elhamam.png',
     },
     {
       title: t('projects.warehouse'),
-      category: t('projects.warehouse.cat'),
-      image: 'https://images.unsplash.com/photo-1715783058277-812b50959e10?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxpbmR1c3RyaWFsJTIwd2FyZWhvdXNlJTIwYnVpbGRpbmd8ZW58MXx8fHwxNzcxODg4NzgwfDA&ixlib=rb-4.1.0&q=80&w=1080',
+      category: t(''),
+      image: 'public/sakan-omal.png',
     },
   ];
 
@@ -55,7 +70,7 @@ export function HomePage() {
       <section className="relative h-[90vh] flex items-center">
         <div className="absolute inset-0">
           <ImageWithFallback
-            src="https://images.unsplash.com/photo-1739708074380-2552af227a56?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBjb25zdHJ1Y3Rpb24lMjBzaXRlJTIwYnVpbGRpbmclMjBRYXRhcnxlbnwxfHx8fDE3NzE5NzI4OTF8MA&ixlib=rb-4.1.0&q=80&w=1080"
+            src="/taht-tashteb.png"
             alt="Construction site"
             className="w-full h-full object-cover"
           />
@@ -133,7 +148,7 @@ export function HomePage() {
             <div className="relative">
               <div className="absolute -top-6 -left-6 w-full h-full border-4 border-primary/20"></div>
               <ImageWithFallback
-                src="https://images.unsplash.com/photo-1552879890-3a06dd3a06c2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxjb25zdHJ1Y3Rpb24lMjB3b3JrZXJzJTIwc2FmZXR5JTIwaGVsbWV0c3xlbnwxfHx8fDE3NzE5MjE1NjF8MA&ixlib=rb-4.1.0&q=80&w=1080"
+                src="/rodet-elhamam.png"
                 alt="Construction team"
                 className="relative w-full h-[500px] object-cover"
               />
@@ -164,13 +179,14 @@ export function HomePage() {
                 </div>
                 <h3 className="text-2xl font-bold text-accent mb-4">{service.title}</h3>
                 <p className="text-muted-foreground leading-relaxed mb-6">{service.description}</p>
+                 {/*
                 <Link
                   to="/services"
                   className="inline-flex items-center gap-2 text-primary hover:gap-4 transition-all uppercase tracking-wider text-sm font-semibold"
                 >
                   {t('services.learnMore')}
                   <ArrowRight className="w-4 h-4" />
-                </Link>
+                </Link> */}
               </div>
             ))}
           </div>
@@ -200,8 +216,8 @@ export function HomePage() {
                     alt={project.title}
                     className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
                   />
-                  <div className="absolute inset-0 bg-primary/0 group-hover:bg-primary/80 transition-colors duration-300 flex items-center justify-center">
-                    <span className="text-white opacity-0 group-hover:opacity-100 transition-opacity uppercase tracking-wider font-semibold">
+                  <div className="absolute inset-0 bg-primary/0  transition-colors duration-300 flex items-center justify-center">
+                    <span className="text-white opacity-0  transition-opacity uppercase tracking-wider font-semibold">
                       {t('projects.viewProject')}
                     </span>
                   </div>
@@ -211,7 +227,6 @@ export function HomePage() {
                     <h3 className="text-xl font-bold text-accent mb-1">{project.title}</h3>
                     <p className="text-sm text-muted-foreground uppercase tracking-wider">{project.category}</p>
                   </div>
-                  <ArrowRight className="w-5 h-5 text-primary" />
                 </div>
               </div>
             ))}
@@ -229,7 +244,7 @@ export function HomePage() {
         </div>
       </section>
 
-      {/* Statistics */}
+      {/* Statistics 
       <section className="py-20 bg-accent text-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
@@ -246,7 +261,7 @@ export function HomePage() {
             ))}
           </div>
         </div>
-      </section>
+      </section> */}
 
       {/* Call to Action */}
       <section className="py-20 bg-primary">

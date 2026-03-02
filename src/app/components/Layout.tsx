@@ -4,7 +4,7 @@ import { useState } from 'react';
 import { Link, Outlet, useLocation } from 'react-router';
 import { Menu, X, Phone, Mail, MapPin, Facebook, Instagram, Linkedin, Twitter } from 'lucide-react';
 import { useLanguage } from '../contexts/LanguageContext';
-import logoImage from '../../assets/IMG_3940.jpg';
+import logoImage from '/logo.jpg';
 
 export function Layout() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -14,7 +14,7 @@ export function Layout() {
   const navItems = [
     { path: '/', label: t('nav.home') },
     { path: '/about', label: t('nav.about') },
-    { path: '/services', label: t('nav.services') },
+    //{ path: '/services', label: t('nav.services') },
     { path: '/projects', label: t('nav.projects') },
     { path: '/contact', label: t('nav.contact') },
   ];
@@ -43,8 +43,8 @@ export function Layout() {
                   </>
                 ) : (
                   <>
-                    <span className="text-4xl font-bold text-accent leading-tight">روك سوليد</span>
-                    <span className="text-s text-muted-foreground uppercase tracking-wider">للتجارة والمقاولات</span>
+                    <span className="text-4xl font-bold text-accent leading-tight">روك سولد للتجارة والمقاولات</span>
+                    <span className="text-s text-muted-foreground uppercase tracking-wider"> </span>
                   </>
                 )}
               </div>
@@ -168,7 +168,7 @@ export function Layout() {
             {/* Company Info */}
             <div>
               <div className="flex items-center gap-3 mb-4">
-                <img src={logoImage} alt="Rock Solid Logo" className="h-12 w-auto brightness-0 invert" />
+              <img src="/logo.jpg" alt="Rock Solid Logo" className="h-12 w-auto" />
               </div>
               <p className="text-sm text-gray-400 leading-relaxed">
                 {t('footer.tagline')}
@@ -189,7 +189,7 @@ export function Layout() {
               </ul>
             </div>
 
-            {/* Services */}
+            {/* Services 
             <div>
               <h4 className="text-white mb-4 uppercase tracking-wider text-sm">{t('footer.services')}</h4>
               <ul className="space-y-2 text-sm text-gray-400">
@@ -199,7 +199,8 @@ export function Layout() {
                 <li>{t('footer.service4')}</li>
                 <li>{t('footer.service5')}</li>
               </ul>
-            </div>
+            </div> */}
+            
 
             {/* Contact Info */}
             <div>

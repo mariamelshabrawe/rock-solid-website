@@ -43,7 +43,7 @@ export function AboutPage() {
       <section className="relative h-[60vh] flex items-center">
         <div className="absolute inset-0">
           <ImageWithFallback
-            src="https://images.unsplash.com/photo-1762146828422-50a8bd416d3c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxhcmNoaXRlY3R1cmUlMjBibHVlcHJpbnRzJTIwZW5naW5lZXJ8ZW58MXx8fHwxNzcxOTcyODk0fDA&ixlib=rb-4.1.0&q=80&w=1080"
+            src="/rodet-elhamam2.png"
             alt="About us"
             className="w-full h-full object-cover"
           />
@@ -71,7 +71,7 @@ export function AboutPage() {
               <div className="relative">
                 <div className="absolute -bottom-6 -right-6 w-full h-full border-4 border-primary/20"></div>
                 <ImageWithFallback
-                  src="https://images.unsplash.com/photo-1759771611523-0cc0366b8333?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxhcmNoaXRlY3R1cmFsJTIwY29uc3RydWN0aW9uJTIwcHJvamVjdCUyMGNvbmNyZXRlfGVufDF8fHx8MTc3MTk3Mjg5Mnww&ixlib=rb-4.1.0&q=80&w=1080"
+                  src="/rodet-elhamam3.png"
                   alt="Construction project"
                   className="relative w-full h-[500px] object-cover"
                 />
@@ -156,8 +156,9 @@ export function AboutPage() {
         </div>
       </section>
 
-      {/* Company Timeline */}
+      {/* Company Timeline *
       <section className="py-20 bg-accent text-white">
+        
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <div className="flex gap-2 justify-center mb-4">
@@ -171,7 +172,7 @@ export function AboutPage() {
           </div>
 
           <div className="relative">
-            {/* Timeline line */}
+       
             <div className="hidden md:block absolute left-1/2 top-0 bottom-0 w-1 bg-primary/30 transform -translate-x-1/2"></div>
 
             <div className="space-y-12">
@@ -185,7 +186,7 @@ export function AboutPage() {
                     </div>
                   </div>
                   
-                  {/* Center dot */}
+                
                   <div className="hidden md:flex absolute left-1/2 w-6 h-6 bg-primary border-4 border-accent rounded-full transform -translate-x-1/2"></div>
                   
                   <div className="hidden md:block w-1/2"></div>
@@ -195,39 +196,13 @@ export function AboutPage() {
           </div>
         </div>
       </section>
+              */}
 
-      {/* Team Section */}
-      <section className="py-20 bg-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <div className="flex gap-2 justify-center mb-4">
-            <div className="w-2 h-2 bg-primary"></div>
-            <div className="w-2 h-2 bg-primary/60"></div>
-          </div>
-          <h2 className="text-4xl md:text-5xl font-bold text-accent mb-6">{t('about.team.title')}</h2>
-          <p className="text-xl text-muted-foreground max-w-3xl mx-auto mb-12">
-            {t('about.team.text')}
-          </p>
-          
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-8 mt-12">
-            <div className="text-center">
-              <div className="text-5xl font-bold text-primary mb-2">50+</div>
-              <div className="text-muted-foreground uppercase tracking-wider text-sm">Engineers</div>
-            </div>
-            <div className="text-center">
-              <div className="text-5xl font-bold text-primary mb-2">120+</div>
-              <div className="text-muted-foreground uppercase tracking-wider text-sm">Skilled Workers</div>
-            </div>
-            <div className="text-center">
-              <div className="text-5xl font-bold text-primary mb-2">20+</div>
-              <div className="text-muted-foreground uppercase tracking-wider text-sm">Architects</div>
-            </div>
-            <div className="text-center">
-              <div className="text-5xl font-bold text-primary mb-2">15+</div>
-              <div className="text-muted-foreground uppercase tracking-wider text-sm">Safety Officers</div>
-            </div>
-          </div>
-        </div>
-      </section>
+      
+      
+
+      
+    
     </div>
   );
 }
