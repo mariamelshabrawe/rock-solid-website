@@ -53,7 +53,7 @@ export function HomePage() {
     {
       title: t('projects.warehouse'),
       category: t(''),
-      image: 'public/sakan-omal.png',
+      image: '/sakan-omal.png',
     },
   ];
 
