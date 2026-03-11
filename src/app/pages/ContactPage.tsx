@@ -67,13 +67,13 @@ export function ContactPage() {
     {
       icon: Building2,
       title: 'Project Inquiries',
-      email: 'barazan1000@hotmail.com',
+      email: 'rocksolid974@gmail.com',
       phone: '+974 30660400',
     },
     {
       icon: MessageSquare,
       title: 'General Questions',
-      email: 'barazan1000@hotmail.com',
+      email: 'rocksolid974@gmail.com',
       phone: '+974 30660400',
     },
   ];

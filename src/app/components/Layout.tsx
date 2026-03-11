@@ -36,18 +36,24 @@ export function Layout() {
             <Link to="/" className="flex items-center gap-4">
               <img src={logoImage} alt="Rock Solid Logo" className="h-20 w-auto" />
               <div className={`flex flex-col ${language === 'ar' ? 'items-end' : 'items-start'}`}>
-                {language === 'en' ? (
-                  <>
-                    <span className="text-4xl font-bold text-accent leading-tight">Rock Solid</span>
-                    <span className="text-s text-muted-foreground uppercase tracking-wider">Construction & Trading</span>
-                  </>
-                ) : (
-                  <>
-                    <span className="text-4xl font-bold text-accent leading-tight">روك سولد للتجارة والمقاولات</span>
-                    <span className="text-s text-muted-foreground uppercase tracking-wider"> </span>
-                  </>
-                )}
-              </div>
+  {language === 'en' ? (
+    <>
+      <span translate="no" className="text-4xl font-bold text-accent leading-tight">
+        Rock Solid
+      </span>
+      <span className="text-s text-muted-foreground uppercase tracking-wider">
+        Construction & Trading
+      </span>
+    </>
+  ) : (
+    <>
+      <span translate="no" className="text-4xl font-bold text-accent leading-tight">
+        روك سولد للتجارة والمقاولات
+      </span>
+      <span className="text-s text-muted-foreground uppercase tracking-wider"></span>
+    </>
+  )}
+</div>
             </Link>
 
             {/* Desktop Navigation */}

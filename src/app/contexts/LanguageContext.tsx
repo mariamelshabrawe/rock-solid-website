@@ -217,11 +217,21 @@ const translations: Record<Language, Record<string, string>> = {
 
     'project.six': 'Gypsum Works',
     'project.seven': 'Decorative Works',
+    'project.eight': 'Villa Al-Ghuwayriyah',
+    'project.nine': 'Umm-Salal Ali',
+    'project.ten': 'Majlis Villa - Umm Qarn',
+    'project.eleven': 'Villa Al-Froush',
+    'project.twelve': 'Villa Umm Qarn',
+
 
     'project.one.location':'Al Rayyan, Qatar' ,
     'project.four.location': 'Al Daayen, Qatar',
     'project.five.location': 'Al Shahaniya, Qatar',
     'project.location': 'Doha, Qatar',
+    'project.eight.location': 'Al-Ghuwayriyah, Qatar',
+    'project.eleven.location': 'Al-Froush, Umm Salal',
+    'project.twelve.location': 'Umm Qarn, Al Daayen',
+
 
     
 
@@ -421,6 +431,11 @@ const translations: Record<Language, Record<string, string>> = {
     'project.four.location': 'الظعاين، قطر',
     'project.five.location': 'الشحانية، قطر',
     'project.location': 'الدوحه، قطر',
+    'project.eight.location': 'الغويرية',
+    'project.eleven.location': 'الفروش، أم صلال',
+        'project.twelve.location': 'ام قرن، الظعاين',
+    
+
 
     'project.two': 'المناصير',
     'project.two.two': 'دورين - بنت هاوس - غرفة سائق',
@@ -436,6 +451,18 @@ const translations: Record<Language, Record<string, string>> = {
 
     'project.six': ' أعمال جبس',
     'project.seven': 'أعمال ديكور ',
+    'project.eight': 'فيلا الغويرية',
+    'project.nine': 'ام صلال علي',
+    'project.ten': 'مجلس فيلا أم قرن ',
+    'project.eleven': 'فيلا الفروش',
+    'project.twelve': 'فيلا أم قرن ',
+
+
+
+
+
+
+
 
     // Contact Page
     'contact.hero.title': 'اتصل بنا',
@@ -453,7 +480,7 @@ const translations: Record<Language, Record<string, string>> = {
     'contact.info.title': 'معلومات الاتصال',
     'contact.info.address': 'ام صلال محمد ٧١ - شارع ٧٢٦ - مبني ١١ - مكتب رقم ١ ',
     'contact.info.phone': ' ٣٠٦٦٠٤٠٠ ٩٧٤+',
-    'contact.info.email': 'barazan1000@hotmail.com',
+    'contact.info.email': ' rocksolid974@gmail.com',
     'contact.info.visit': 'تفضل بزيارة مكتبنا',
     'contact.info.ready': ' جاهز لبناء مشروع أحلامك ؟',
     'contact.info.team': 'فريقنا من الخبراء على أتم الاستعداد لتحويل رؤيتك إلى واقع ملموس. تواصل معنا اليوم للحصول على استشارة ',
