@@ -252,7 +252,7 @@ const translations: Record<Language, Record<string, string>> = {
     'contact.info.title': 'Contact Information',
     'contact.info.address': 'Umm Salal Muhammad 71 – Street 726 – Building 11 – Office No 1',
     'contact.info.phone': '+974 30660400',
-    'contact.info.email': 'barazan1000@hotmail.com',
+    'contact.info.email': 'rocksolid974@gmail.com',
     'contact.info.visit': 'Visit Our Office',
     'contact.info.team': 'Our team of experts is standing by to turn your vision into reality. Contact us today for a free consultation',
     'contact.hours.title': 'P.O. Box',

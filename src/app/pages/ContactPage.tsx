@@ -46,7 +46,7 @@ export function ContactPage() {
     {
       icon: Mail,
       title: t('contact.form.email'),
-      details: ['barazan1000@hotmail.com', ''],
+      details: ['rocksolid974@gmail.com', ''],
       description: '',
     },
     {
