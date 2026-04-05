@@ -46,7 +46,7 @@ export function ContactPage() {
     {
       icon: Mail,
       title: t('contact.form.email'),
-      details: ['rocksolid974@gmail.com', ''],
+      details: ['info@rocksolidqatar.com', ''],
       description: '',
     },
     {
@@ -67,13 +67,13 @@ export function ContactPage() {
     {
       icon: Building2,
       title: 'Project Inquiries',
-      email: 'rocksolid974@gmail.com',
+      email: 'info@rocksolidqatar.com',
       phone: '+974 30660400',
     },
     {
       icon: MessageSquare,
       title: 'General Questions',
-      email: 'rocksolid974@gmail.com',
+      email: 'info@rocksolidqatar.com',
       phone: '+974 30660400',
     },
   ];
